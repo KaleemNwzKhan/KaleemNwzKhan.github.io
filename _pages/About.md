@@ -22,7 +22,7 @@ I am a Ph.D. <del>student</del> candidate (<a href="/assets/pdf/Resume_Khan.pdf"
 </p>
 
 <p>
-<strong>Research.</strong> My research focuses on enabling autonomous mobile systems to build a shared, continuously updated understanding of their surroundings through distributed sensing and information sharing. My work addresses the challenges of building accurate and scalable perception systems for real-time autonomous operation. My work has appeared in top mobile and sensing systems venues, including <em>MobiSys</em> and <em>SenSys</em>.
+<strong>Research.</strong> Autonomous vehicles and robots can augment their onboard perception by combining data from roadside sensors and nearby agents. However, doing this reliably at scale remains challenging. My research makes this multi-agent fusion accurate and scalable while preserving real-time performance. My work has appeared in top mobile and sensing systems venues, including <em>MobiSys</em> and <em>SenSys</em>.
 </p>
 
 <p>
