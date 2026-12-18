@@ -353,8 +353,7 @@ nav_order: 2
         </div>
 
         <p class="cisl-body-text">
-          Aligning and transmitting dense 3D LiDAR point clouds between roadside units and moving vehicles introduces high latency and coordinate drift.
-          <strong>System Design:</strong> VRF performs low-latency, high-accuracy 3D point-cloud registration and cooperative fusion directly between roadside infrastructure and connected vehicles in real time.
+          Aligning and transmitting dense 3D LiDAR point clouds between roadside units and moving vehicles introduces high latency and coordinate drift. VRF performs low-latency, high-accuracy 3D point-cloud registration and cooperative fusion directly between roadside infrastructure and connected vehicles in real time.
         </p>
 
         <div class="cisl-actions">
@@ -412,8 +411,7 @@ nav_order: 2
         </div>
 
         <p class="cisl-body-text">
-          Connected vehicles face severe occlusion and wireless bandwidth constraints when sharing perception directly.
-          <strong>System Design:</strong> Published in the ACM Digital Library (DOI: <code>10.1145/3774906.3800484</code>). Replace this sentence with your exact one-paragraph system design summary from the AVR paper.
+          ARC carefully navigates the trade-off between latency and accuracy for point cloud alignment. ARC uses an anchor-based alignment technique to align vehicles to a common coordinate system. It minimizes latency by using grid-based spatial reasoning to perform alignment only in overlapping regions of the point clouds. ARC reuses the same spatial reasoning to selectively share only the most relevant data among vehicles.
         </p>
 
         <div class="cisl-actions">
