@@ -94,27 +94,6 @@ nav_order: 2
     line-height: 1.35;
     text-align: left;
   }
-  .cisl-metrics-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 0.45rem;
-    text-align: center;
-  }
-  .cisl-metric-pill {
-    padding: 0.45rem 0.25rem;
-    border-radius: 8px;
-    border: 1px solid var(--global-divider-color, #e2e8f0);
-    background: var(--global-bg-color, #f8fafc);
-  }
-  .cisl-metric-val {
-    font-weight: 700;
-    font-size: 0.9rem;
-    color: var(--global-theme-color, #0284c7);
-  }
-  .cisl-metric-lbl {
-    font-size: 0.68rem;
-    color: var(--global-text-color-light, #64748b);
-  }
   .cisl-badges {
     display: flex;
     flex-wrap: wrap;
@@ -156,16 +135,6 @@ nav_order: 2
     color: var(--global-text-color-light, #64748b);
     margin-bottom: 0.55rem;
     line-height: 1.45;
-  }
-  .cisl-stack-line {
-    font-size: 0.76rem;
-    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-    padding: 0.25rem 0.55rem;
-    border-radius: 6px;
-    background: var(--global-bg-color, #f1f5f9);
-    border: 1px solid var(--global-divider-color, #e2e8f0);
-    margin-bottom: 0.65rem;
-    display: inline-block;
   }
   .cisl-body-text {
     font-size: 0.9rem;
@@ -250,6 +219,7 @@ nav_order: 2
             <strong>VCam Overview:</strong> Roadside cameras project detections onto a shared top-down satellite plane (OGH + RWBF) for ego-AV self-localization (STVP).
           </div>
         </div>
+      </div> <!-- FIXED: closed .cisl-visual-col -->
 
       <div>
         <div class="cisl-badges">
@@ -360,7 +330,7 @@ nav_order: 2
   </article>
 
   <!-- ================================================================= -->
-  <!-- PROJECT 3: AVR (Vehicle-to-Vehicle Cooperative Perception)        -->
+  <!-- PROJECT 3: ARC (Vehicle-to-Vehicle Cooperative Perception)        -->
   <!-- ================================================================= -->
   <article class="cisl-project-card" data-categories="cooperative-perception v2v">
     <div class="cisl-card-grid">
@@ -369,11 +339,11 @@ nav_order: 2
           <div class="cisl-figure-frame" style="--fig-ratio: 16 / 6.5;">
             <object data="{{ '/assets/pdf/avr_overview.pdf' | relative_url }}#toolbar=0&navpanes=0&scrollbar=0&view=FitH"
                     type="application/pdf">
-              <a href="{{ '/assets/pdf/avr_overview.pdf' | relative_url }}" target="_blank">View AVR Overview (PDF)</a>
+              <a href="{{ '/assets/pdf/avr_overview.pdf' | relative_url }}" target="_blank">View ARC Overview (PDF)</a>
             </object>
           </div>
           <div class="cisl-figure-caption">
-            <strong>AVR Overview:</strong> Vehicle-to-vehicle (V2V) cooperative perception system enabling connected vehicles to share and fuse perception directly.
+            <strong>ARC Overview:</strong> Vehicle-to-vehicle (V2V) cooperative perception system enabling connected vehicles to share and fuse perception directly.
           </div>
         </div>
       </div>
@@ -384,7 +354,7 @@ nav_order: 2
           <span class="cisl-badge-neutral">ACM 2026</span>
         </div>
 
-        <h2 class="cisl-project-title">AVR: Vehicle-to-Vehicle Cooperative Perception</h2>
+        <h2 class="cisl-project-title">ARC: Vehicle-to-Vehicle Cooperative Perception</h2>
 
         <div class="cisl-meta-line">
           <strong><u>Kaleem Nawaz Khan</u></strong> et al. <em>(Rochester Institute of Technology)</em>
@@ -401,14 +371,14 @@ nav_order: 2
           <a href="https://doi.org/10.1145/3774906.3800484" target="_blank" class="cisl-btn">
             <i class="fa-solid fa-link"></i> ACM DOI
           </a>
-          <button type="button" class="cisl-btn" onclick="toggleDrawer('avr-bib')">
+          <button type="button" class="cisl-btn" onclick="toggleDrawer('arc-bib')">
             <i class="fa-solid fa-quote-right"></i> BibTeX
           </button>
         </div>
 
-        <div id="avr-bib" class="cisl-drawer">
-          <pre>@inproceedings{khan2026avr,
-  title     = {AVR},
+        <div id="arc-bib" class="cisl-drawer">
+          <pre>@inproceedings{khan2026arc,
+  title     = {ARC},
   author    = {Khan, Kaleem Nawaz and others},
   year      = {2026},
   publisher = {ACM},
