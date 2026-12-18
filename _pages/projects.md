@@ -1,7 +1,7 @@
 ---
 layout: page
 permalink: /projects/
-title: Projects
+title: projects
 nav: true
 nav_order: 2
 ---
@@ -66,15 +66,26 @@ nav_order: 2
     background: #ffffff;
     border: 1px solid var(--global-divider-color, #e2e8f0);
     border-radius: 8px;
-    padding: 0.5rem;
+    padding: 0.4rem;
     text-align: center;
+    overflow: hidden;
   }
-  .cisl-figure-box object {
+  .cisl-figure-frame {
     width: 100%;
-    height: 270px;
-    border: none;
+    aspect-ratio: var(--fig-ratio, 16 / 10);
+    background: #ffffff;
     border-radius: 4px;
+    overflow: hidden;
+    position: relative;
+  }
+  .cisl-figure-frame object,
+  .cisl-figure-frame img {
+    width: 100%;
+    height: 100%;
+    border: none;
     display: block;
+    background: #ffffff;
+    object-fit: contain;
   }
   .cisl-figure-caption {
     font-size: 0.76rem;
@@ -229,10 +240,12 @@ nav_order: 2
     <div class="cisl-card-grid">
       <div class="cisl-visual-col">
         <div class="cisl-figure-box">
-          <object data="{{ '/assets/pdf/Fig6.pdf' | relative_url }}#toolbar=0&navpanes=0&scrollbar=0&view=FitH"
-                  type="application/pdf">
-            <a href="{{ '/assets/pdf/Fig6.pdf' | relative_url }}" target="_blank">View VCam Overview (PDF)</a>
-          </object>
+          <div class="cisl-figure-frame" style="--fig-ratio: 16 / 8.5;">
+            <object data="{{ '/assets/pdf/Fig6.pdf' | relative_url }}#toolbar=0&navpanes=0&scrollbar=0&view=Fit"
+                    type="application/pdf">
+              <a href="{{ '/assets/pdf/Fig6.pdf' | relative_url }}" target="_blank">View VCam Overview (PDF)</a>
+            </object>
+          </div>
           <div class="cisl-figure-caption">
             <strong>VCam Overview (Fig. 6):</strong> Multi-angle traffic cameras stream to the RSU (1), map to a georeferenced satellite plane (2), detect &amp; project dynamic objects (3), merge duplicates (4), and broadcast to the ego vehicle (5), which self-localizes (6), fuses views (7), and feeds downstream planning (8).
           </div>
@@ -268,11 +281,15 @@ nav_order: 2
         </div>
 
         <div class="cisl-stack-line">
-          Stack: Python, OpenCV, SAM, DINOv2, Homography, Sensor Fusion
+          Stack: ROS2, Python, OpenCV, SAM, DINOv2, Homography, Sensor Fusion
         </div>
 
         <p class="cisl-body-text">
-          Blind spots remain major safety hazards for both human drivers and autonomous vehicles (AVs). They become even more severe at intersections. One solution is to deploy 3D sensors, such as LiDAR, at intersections. These sensors share a 3D view of the intersection with nearby AVs. However, deploying expensive LiDAR at every intersection is impractical. Instead, we can leverage ubiquitous traffic cameras. However, cameras capture 2D projections of the 3D world. Fusing multiple camera views without the depth is challenging. To address this, instead of direct fusion, VCam fuses cameras in a shared top-down view. First, VCam aligns road orientations to project each camera onto the top-down view. Next, when a vehicle is visible in multiple views, small alignment errors can create duplicate vehicles. VCam merges duplicate vehicles based on cameras’ alignment accuracy and confidence. This creates a unified top-down view of the intersection. To use this shared view, an AV must find its own position within it. For this, VCam combines GPS, past motion, and the onboard camera to locate the AV. Evaluated on real-world and simulated traces, VCam aligns cameras views within 0.3 meters mean position error. It merges detections with up to 93% recall, and achieves lane-level localization. Moreover, VCam maintains an average end-to-end latency under 30 ms.
+          <strong>Motivation:</strong> Blind spots remain major safety hazards for both human drivers and autonomous vehicles (AVs). They become even more severe at intersections. One solution is to deploy 3D sensors, such as LiDAR, at intersections. These sensors share a 3D view of the intersection with nearby AVs. However, deploying expensive LiDAR at every intersection is impractical. Instead, we can leverage ubiquitous traffic cameras. However, cameras capture 2D projections of the 3D world. Fusing multiple camera views without the depth is challenging.
+        </p>
+
+        <p class="cisl-body-text">
+          <strong>System Design:</strong> To address this, instead of direct fusion, VCam fuses cameras in a shared top-down view. First, VCam aligns road orientations to project each camera onto the top-down view. Next, when a vehicle is visible in multiple views, small alignment errors can create duplicate vehicles. VCam merges duplicate vehicles based on cameras’ alignment accuracy and confidence. This creates a unified top-down view of the intersection. To use this shared view, an AV must find its own position within it. For this, VCam combines GPS, past motion, and the onboard camera to locate the AV.
         </p>
 
         <div class="cisl-actions">
@@ -315,10 +332,12 @@ nav_order: 2
     <div class="cisl-card-grid">
       <div class="cisl-visual-col">
         <div class="cisl-figure-box">
-          <object data="{{ '/assets/pdf/vrf_overview.pdf' | relative_url }}#toolbar=0&navpanes=0&scrollbar=0&view=FitH"
-                  type="application/pdf">
-            <a href="{{ '/assets/pdf/vrf_overview.pdf' | relative_url }}" target="_blank">View VRF Overview (PDF)</a>
-          </object>
+          <div class="cisl-figure-frame" style="--fig-ratio: 16 / 9;">
+            <object data="{{ '/assets/pdf/vrf_overview.pdf' | relative_url }}#toolbar=0&navpanes=0&scrollbar=0&view=Fit"
+                    type="application/pdf">
+              <a href="{{ '/assets/pdf/vrf_overview.pdf' | relative_url }}" target="_blank">View VRF Overview (PDF)</a>
+            </object>
+          </div>
           <div class="cisl-figure-caption">
             <strong>VRF Overview:</strong> Real-time 3D point-cloud registration and fusion between roadside infrastructure and connected vehicles.
           </div>
@@ -371,10 +390,12 @@ nav_order: 2
     <div class="cisl-card-grid">
       <div class="cisl-visual-col">
         <div class="cisl-figure-box">
-          <object data="{{ '/assets/pdf/avr_overview.pdf' | relative_url }}#toolbar=0&navpanes=0&scrollbar=0&view=FitH"
-                  type="application/pdf">
-            <a href="{{ '/assets/pdf/avr_overview.pdf' | relative_url }}" target="_blank">View AVR Overview (PDF)</a>
-          </object>
+          <div class="cisl-figure-frame" style="--fig-ratio: 16 / 9;">
+            <object data="{{ '/assets/pdf/avr_overview.pdf' | relative_url }}#toolbar=0&navpanes=0&scrollbar=0&view=Fit"
+                    type="application/pdf">
+              <a href="{{ '/assets/pdf/avr_overview.pdf' | relative_url }}" target="_blank">View AVR Overview (PDF)</a>
+            </object>
+          </div>
           <div class="cisl-figure-caption">
             <strong>AVR Overview:</strong> Vehicle-to-vehicle (V2V) cooperative perception system enabling connected vehicles to share and fuse perception directly.
           </div>
