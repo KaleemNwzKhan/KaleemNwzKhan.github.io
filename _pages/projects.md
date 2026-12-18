@@ -359,13 +359,10 @@ nav_order: 2
 
         <div class="cisl-actions">
           <a href="https://dl.acm.org/doi/pdf/10.1145/3774906.3800484" target="_blank" class="cisl-btn cisl-btn-primary">
-            <i class="fa-regular fa-file-pdf"></i> Paper (ACM PDF)
+            <i class="fa-regular fa-file-pdf"></i> Paper (PDF)
           </a>
           <a href="https://github.com/KaleemNwzKhan/ARC_2025" target="_blank" rel="noopener noreferrer" class="cisl-btn">
             <i class="fa-brands fa-github"></i> GitHub
-          </a>
-          <a href="https://doi.org/10.1145/3774906.3800484" target="_blank" class="cisl-btn">
-            <i class="fa-solid fa-link"></i> ACM DOI
           </a>
           <button type="button" class="cisl-btn" onclick="toggleDrawer('arc-bib')">
             <i class="fa-solid fa-quote-right"></i> BibTeX
