@@ -219,19 +219,18 @@ nav_order: 2
             <strong>VCam Overview:</strong> Roadside cameras project detections onto a shared top-down satellite plane (OGH + RWBF) for ego-AV self-localization (STVP).
           </div>
         </div>
-      </div> <!-- FIXED: closed .cisl-visual-col -->
+      </div>
 
       <div>
         <div class="cisl-badges">
           <span class="cisl-badge">Infrastructure-Based Cooperative Perception</span>
-          <span class="cisl-badge-neutral">May 2025 – Dec. 2026</span>
           <span class="cisl-badge-neutral">Submitted to ACM MobiSys 2027</span>
         </div>
 
         <h2 class="cisl-project-title">VCam: Extending Vehicle Vision with Existing Traffic Cameras</h2>
 
         <div class="cisl-meta-line">
-          <strong><u>Kaleem Nawaz Khan</u></strong>, Dharmik Dineshkumar, Ananth Kamath, Hrishit Kotadia, Fawad Ahmad <em>(Rochester Institute of Technology)</em>
+          <strong><u>Kaleem Nawaz Khan</u></strong>, Dharmik Dineshkumar, Ananth Kamath, Hrishit Kotadia, Fawad Ahmad
         </div>
 
         <p class="cisl-body-text">
@@ -242,11 +241,11 @@ nav_order: 2
           <a href="{{ '/assets/pdf/Kaleem_Nawaz_Khan_VCIP_Mobisys_27.pdf' | relative_url }}" target="_blank" class="cisl-btn cisl-btn-primary">
             <i class="fa-regular fa-file-pdf"></i> Paper (PDF)
           </a>
+          <a href="https://github.com/KaleemNwzKhan/VCP" target="_blank" rel="noopener noreferrer" class="cisl-btn">
+            <i class="fa-brands fa-github"></i> GitHub
+          </a>
           <button type="button" class="cisl-btn" onclick="toggleDrawer('vcam-bib')">
             <i class="fa-solid fa-quote-right"></i> BibTeX
-          </button>
-          <button type="button" class="cisl-btn" onclick="toggleDrawer('vcam-bench')">
-            <i class="fa-solid fa-chart-bar"></i> Evaluation Highlights
           </button>
         </div>
 
@@ -257,15 +256,6 @@ nav_order: 2
   note      = {Submitted to ACM MobiSys 2027},
   year      = {2026}
 }</pre>
-        </div>
-
-        <div id="vcam-bench" class="cisl-drawer">
-          <ul style="margin: 0; padding-left: 1.2rem;">
-            <li><strong>Ground-Plane Alignment:</strong> 0.3 m mean position error (7.3 px on LUMPI; 3.8 px on CARLA), outperforming D2-Net (5.3 m) and COTR (4.7 m).</li>
-            <li><strong>Multi-Camera Fusion:</strong> Up to 93% recall and 90% F1-score at IoU 0.5; maintains &gt;90% recall across low to high traffic densities.</li>
-            <li><strong>Lane-Level Localization:</strong> Correctly identifies ego vehicle in 96.8%–98.5% of frames on LUMPI without HD maps.</li>
-            <li><strong>Real-Time Execution:</strong> 26 ms mean end-to-end latency on LUMPI (45 ms P95) and 29 ms on CARLA.</li>
-          </ul>
         </div>
       </div>
     </div>
@@ -309,6 +299,9 @@ nav_order: 2
         <div class="cisl-actions">
           <a href="{{ '/assets/pdf/VRFusion_Mobisys_24.pdf' | relative_url }}" target="_blank" class="cisl-btn cisl-btn-primary">
             <i class="fa-regular fa-file-pdf"></i> Paper (PDF)
+          </a>
+          <a href="https://github.com/nsslofficial/VRF" target="_blank" rel="noopener noreferrer" class="cisl-btn">
+            <i class="fa-brands fa-github"></i> GitHub
           </a>
           <button type="button" class="cisl-btn" onclick="toggleDrawer('vrf-bib')">
             <i class="fa-solid fa-quote-right"></i> BibTeX
@@ -357,7 +350,7 @@ nav_order: 2
         <h2 class="cisl-project-title">ARC: Vehicle-to-Vehicle Cooperative Perception</h2>
 
         <div class="cisl-meta-line">
-          <strong><u>Kaleem Nawaz Khan</u></strong> et al. <em>(Rochester Institute of Technology)</em>
+          <strong><u>Kaleem Nawaz Khan</u></strong> et al.
         </div>
 
         <p class="cisl-body-text">
@@ -367,6 +360,9 @@ nav_order: 2
         <div class="cisl-actions">
           <a href="https://dl.acm.org/doi/pdf/10.1145/3774906.3800484" target="_blank" class="cisl-btn cisl-btn-primary">
             <i class="fa-regular fa-file-pdf"></i> Paper (ACM PDF)
+          </a>
+          <a href="https://github.com/KaleemNwzKhan/ARC_2025" target="_blank" rel="noopener noreferrer" class="cisl-btn">
+            <i class="fa-brands fa-github"></i> GitHub
           </a>
           <a href="https://doi.org/10.1145/3774906.3800484" target="_blank" class="cisl-btn">
             <i class="fa-solid fa-link"></i> ACM DOI
