@@ -1,7 +1,7 @@
 ---
 layout: page
 permalink: /projects/
-title: projects
+title: Projects
 description: Research systems in cooperative perception, roadside infrastructure, and autonomous driving.
 nav: true
 nav_order: 2
