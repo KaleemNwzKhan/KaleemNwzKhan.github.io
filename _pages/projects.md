@@ -247,7 +247,7 @@ nav_order: 2
             </object>
           </div>
           <div class="cisl-figure-caption">
-            <strong>VCam Overview (Fig. 6):</strong> Roadside cameras project detections onto a shared top-down satellite plane (OGH + RWBF) for ego-AV self-localization (STVP).
+            <strong>VCam Overview:</strong> Roadside cameras project detections onto a shared top-down satellite plane (OGH + RWBF) for ego-AV self-localization (STVP).
           </div>
         </div>
 
@@ -285,8 +285,7 @@ nav_order: 2
         </div>
 
         <p class="cisl-body-text">
-          Fusing multiple 2D traffic cameras without depth is challenging, yet deploying expensive LiDAR at every intersection is impractical.
-          <strong>System Design:</strong> Instead of direct fusion, VCam aligns road orientations to project each camera onto a shared top-down view, merges duplicate vehicles based on alignment accuracy and confidence, and combines GPS, past motion, and the onboard camera so the AV can locate itself within the unified view.
+          Fusing multiple 2D traffic cameras without depth is challenging, yet deploying expensive 3D sensors at every intersection is impractical. Instead of direct fusion, VCam aligns road orientations to project each camera onto a shared top-down view, merges duplicate vehicles based on alignment accuracy and confidence, and combines GPS, past motion, and the onboard camera so the AV can locate itself within the unified view.
         </p>
 
         <div class="cisl-actions">
