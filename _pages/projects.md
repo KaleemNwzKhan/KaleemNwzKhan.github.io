@@ -251,22 +251,6 @@ nav_order: 2
           </div>
         </div>
 
-        <div class="cisl-metrics-grid">
-          <div class="cisl-metric-pill">
-            <div class="cisl-metric-val">0.3 m</div>
-            <div class="cisl-metric-lbl">Mean Pos. Error</div>
-          </div>
-          <div class="cisl-metric-pill">
-            <div class="cisl-metric-val">93%</div>
-            <div class="cisl-metric-lbl">Fusion Recall</div>
-          </div>
-          <div class="cisl-metric-pill">
-            <div class="cisl-metric-val">&lt;30 ms</div>
-            <div class="cisl-metric-lbl">E2E Latency</div>
-          </div>
-        </div>
-      </div>
-
       <div>
         <div class="cisl-badges">
           <span class="cisl-badge">Infrastructure-Based Cooperative Perception</span>
@@ -278,10 +262,6 @@ nav_order: 2
 
         <div class="cisl-meta-line">
           <strong><u>Kaleem Nawaz Khan</u></strong>, Dharmik Dineshkumar, Ananth Kamath, Hrishit Kotadia, Fawad Ahmad <em>(Rochester Institute of Technology)</em>
-        </div>
-
-        <div class="cisl-stack-line">
-          Stack: ROS2, Python, OpenCV, SAM, DINOv2, Homography, Sensor Fusion
         </div>
 
         <p class="cisl-body-text">
