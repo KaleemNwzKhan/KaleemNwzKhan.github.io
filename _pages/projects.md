@@ -69,9 +69,10 @@ nav_order: 2
     padding: 0.5rem;
     text-align: center;
   }
-  .cisl-figure-box img {
+  .cisl-figure-box object {
     width: 100%;
-    height: auto;
+    height: 270px;
+    border: none;
     border-radius: 4px;
     display: block;
   }
@@ -81,19 +82,6 @@ nav_order: 2
     margin-top: 0.45rem;
     line-height: 1.38;
     text-align: left;
-  }
-  .cisl-gallery-grid {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 1rem;
-    margin-top: 1.25rem;
-    padding-top: 1.25rem;
-    border-top: 1px solid var(--global-divider-color, #e2e8f0);
-  }
-  @media (min-width: 768px) {
-    .cisl-gallery-grid {
-      grid-template-columns: repeat(2, 1fr);
-    }
   }
   .cisl-metrics-grid {
     display: grid;
@@ -241,9 +229,12 @@ nav_order: 2
     <div class="cisl-card-grid">
       <div class="cisl-visual-col">
         <div class="cisl-figure-box">
-          <img src="{{ '/assets/img/vcam_fig6.png' | relative_url }}" alt="VCam End-to-End System Overview (Figure 6)">
+          <object data="{{ '/assets/pdf/Fig6.pdf' | relative_url }}#toolbar=0&navpanes=0&scrollbar=0&view=FitH"
+                  type="application/pdf">
+            <a href="{{ '/assets/pdf/Fig6.pdf' | relative_url }}" target="_blank">View VCam Overview (PDF)</a>
+          </object>
           <div class="cisl-figure-caption">
-            <strong>Fig. 6 — End-to-End VCam Pipeline:</strong> Multi-angle traffic cameras stream to the RSU (1), map to a georeferenced satellite plane (2), detect &amp; project dynamic objects (3), merge duplicates (4), and broadcast to the ego vehicle (5), which self-localizes (6), fuses views (7), and feeds downstream planning (8).
+            <strong>VCam Overview (Fig. 6):</strong> Multi-angle traffic cameras stream to the RSU (1), map to a georeferenced satellite plane (2), detect &amp; project dynamic objects (3), merge duplicates (4), and broadcast to the ego vehicle (5), which self-localizes (6), fuses views (7), and feeds downstream planning (8).
           </div>
         </div>
 
@@ -315,37 +306,6 @@ nav_order: 2
         </div>
       </div>
     </div>
-
-    <!-- Combined System Description Gallery (Fig 8, Fig 10, Fig 11, Fig 20) -->
-    <div class="cisl-gallery-grid">
-      <div class="cisl-figure-box">
-        <img src="{{ '/assets/img/vcam_fig8.png' | relative_url }}" alt="VCam Orientation-Guided Homography (Figure 8)">
-        <div class="cisl-figure-caption">
-          <strong>1. Top-Down Homography (Fig. 8):</strong> Feature correspondences between the camera view and rotated satellite view are filtered using SAM road masks and distributed via a spatial grid to compute an accurate offline homography matrix.
-        </div>
-      </div>
-
-      <div class="cisl-figure-box">
-        <img src="{{ '/assets/img/vcam_fig10.png' | relative_url }}" alt="VCam Reliability-Weighted Bounding-Box Fusion (Figure 10)">
-        <div class="cisl-figure-caption">
-          <strong>2. Multi-Camera Object Fusion (Fig. 10):</strong> RWBF weights each projected detection by confidence and homography reprojection error, matches duplicate vehicles across cameras, and estimates a unified top-down oriented bounding box.
-        </div>
-      </div>
-
-      <div class="cisl-figure-box">
-        <img src="{{ '/assets/img/vcam_fig11.png' | relative_url }}" alt="VCam Spatio-Temporal Vehicle Positioning (Figure 11)">
-        <div class="cisl-figure-caption">
-          <strong>3. Ego Self-Localization (Fig. 11):</strong> STVP locates the ego vehicle in the shared map through four stages: GPS/heading filtering, temporal consistency, onboard camera matching (IoU), and multi-cue tie-breaking.
-        </div>
-      </div>
-
-      <div class="cisl-figure-box">
-        <img src="{{ '/assets/img/vcam_fig20.png' | relative_url }}" alt="VCam On-Campus Network Latency Testbed (Figure 20)">
-        <div class="cisl-figure-caption">
-          <strong>4. Real-World Testbed (Fig. 20):</strong> On-campus evaluation setup measuring camera-to-RSU Ethernet streaming latency and RSU-to-vehicle 5 GHz Wi-Fi (802.11ax) wireless broadcast latency.
-        </div>
-      </div>
-    </div>
   </article>
 
   <!-- ================================================================= -->
@@ -355,9 +315,12 @@ nav_order: 2
     <div class="cisl-card-grid">
       <div class="cisl-visual-col">
         <div class="cisl-figure-box">
-          <img src="{{ '/assets/img/vrf_overview.png' | relative_url }}" alt="VRF: Vehicle Road-side Point Cloud Fusion Overview">
+          <object data="{{ '/assets/pdf/vrf_overview.pdf' | relative_url }}#toolbar=0&navpanes=0&scrollbar=0&view=FitH"
+                  type="application/pdf">
+            <a href="{{ '/assets/pdf/vrf_overview.pdf' | relative_url }}" target="_blank">View VRF Overview (PDF)</a>
+          </object>
           <div class="cisl-figure-caption">
-            <strong>VRF Architecture:</strong> Real-time 3D point-cloud registration and fusion between roadside infrastructure and connected vehicles.
+            <strong>VRF Overview:</strong> Real-time 3D point-cloud registration and fusion between roadside infrastructure and connected vehicles.
           </div>
         </div>
       </div>
@@ -408,9 +371,12 @@ nav_order: 2
     <div class="cisl-card-grid">
       <div class="cisl-visual-col">
         <div class="cisl-figure-box">
-          <img src="{{ '/assets/img/avr_overview.png' | relative_url }}" alt="AVR: Vehicle-to-Vehicle Cooperative Perception Overview">
+          <object data="{{ '/assets/pdf/avr_overview.pdf' | relative_url }}#toolbar=0&navpanes=0&scrollbar=0&view=FitH"
+                  type="application/pdf">
+            <a href="{{ '/assets/pdf/avr_overview.pdf' | relative_url }}" target="_blank">View AVR Overview (PDF)</a>
+          </object>
           <div class="cisl-figure-caption">
-            <strong>AVR Architecture:</strong> Vehicle-to-vehicle (V2V) cooperative perception system enabling connected vehicles to share and fuse perception directly.
+            <strong>AVR Overview:</strong> Vehicle-to-vehicle (V2V) cooperative perception system enabling connected vehicles to share and fuse perception directly.
           </div>
         </div>
       </div>
