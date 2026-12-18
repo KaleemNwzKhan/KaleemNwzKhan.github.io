@@ -1,7 +1,7 @@
 ---
 layout: page
 permalink: /projects/
-title: projects
+title: Projects
 nav: true
 nav_order: 2
 ---
@@ -34,8 +34,8 @@ nav_order: 2
     border-color: var(--global-theme-color, #0284c7);
   }
   .cisl-project-card {
-    padding: 1.6rem;
-    margin-bottom: 2.25rem;
+    padding: 1.5rem;
+    margin-bottom: 2rem;
     border-radius: 12px;
     border: 1px solid var(--global-divider-color, #dee2e6);
     background: var(--global-card-bg-color, #ffffff);
@@ -54,25 +54,25 @@ nav_order: 2
   @media (min-width: 992px) {
     .cisl-card-grid {
       grid-template-columns: 5fr 7fr;
-      align-items: start;
+      align-items: center;
     }
   }
   .cisl-visual-col {
     display: flex;
     flex-direction: column;
-    gap: 0.75rem;
+    gap: 0.65rem;
   }
   .cisl-figure-box {
     background: #ffffff;
     border: 1px solid var(--global-divider-color, #e2e8f0);
     border-radius: 8px;
-    padding: 0.4rem;
+    padding: 0.35rem;
     text-align: center;
     overflow: hidden;
   }
   .cisl-figure-frame {
     width: 100%;
-    aspect-ratio: var(--fig-ratio, 16 / 10);
+    aspect-ratio: var(--fig-ratio, 16 / 7);
     background: #ffffff;
     border-radius: 4px;
     overflow: hidden;
@@ -88,104 +88,104 @@ nav_order: 2
     object-fit: contain;
   }
   .cisl-figure-caption {
-    font-size: 0.76rem;
+    font-size: 0.74rem;
     color: #475569;
-    margin-top: 0.45rem;
-    line-height: 1.38;
+    margin-top: 0.35rem;
+    line-height: 1.35;
     text-align: left;
   }
   .cisl-metrics-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 0.5rem;
+    gap: 0.45rem;
     text-align: center;
   }
   .cisl-metric-pill {
-    padding: 0.55rem 0.3rem;
+    padding: 0.45rem 0.25rem;
     border-radius: 8px;
     border: 1px solid var(--global-divider-color, #e2e8f0);
     background: var(--global-bg-color, #f8fafc);
   }
   .cisl-metric-val {
     font-weight: 700;
-    font-size: 0.95rem;
+    font-size: 0.9rem;
     color: var(--global-theme-color, #0284c7);
   }
   .cisl-metric-lbl {
-    font-size: 0.7rem;
+    font-size: 0.68rem;
     color: var(--global-text-color-light, #64748b);
   }
   .cisl-badges {
     display: flex;
     flex-wrap: wrap;
     gap: 0.4rem;
-    margin-bottom: 0.6rem;
+    margin-bottom: 0.5rem;
   }
   .cisl-badge {
-    font-size: 0.74rem;
+    font-size: 0.72rem;
     font-weight: 600;
-    padding: 0.2rem 0.6rem;
+    padding: 0.18rem 0.55rem;
     border-radius: 5px;
     background: rgba(2, 132, 199, 0.12);
     color: var(--global-theme-color, #0284c7);
   }
   .cisl-badge-v2v {
-    font-size: 0.74rem;
+    font-size: 0.72rem;
     font-weight: 600;
-    padding: 0.2rem 0.6rem;
+    padding: 0.18rem 0.55rem;
     border-radius: 5px;
     background: rgba(99, 102, 241, 0.12);
     color: #4f46e5;
   }
   .cisl-badge-neutral {
-    font-size: 0.74rem;
+    font-size: 0.72rem;
     font-weight: 500;
-    padding: 0.2rem 0.6rem;
+    padding: 0.18rem 0.55rem;
     border-radius: 5px;
     border: 1px solid var(--global-divider-color, #dee2e6);
     color: var(--global-text-color-light, #64748b);
   }
   .cisl-project-title {
-    font-size: 1.32rem;
+    font-size: 1.25rem;
     font-weight: 700;
-    margin: 0.2rem 0 0.35rem 0;
-    line-height: 1.35;
+    margin: 0.15rem 0 0.3rem 0;
+    line-height: 1.3;
   }
   .cisl-meta-line {
-    font-size: 0.84rem;
+    font-size: 0.82rem;
     color: var(--global-text-color-light, #64748b);
-    margin-bottom: 0.85rem;
-    line-height: 1.5;
+    margin-bottom: 0.55rem;
+    line-height: 1.45;
   }
   .cisl-stack-line {
-    font-size: 0.8rem;
+    font-size: 0.76rem;
     font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-    padding: 0.35rem 0.65rem;
+    padding: 0.25rem 0.55rem;
     border-radius: 6px;
     background: var(--global-bg-color, #f1f5f9);
     border: 1px solid var(--global-divider-color, #e2e8f0);
-    margin-bottom: 0.9rem;
+    margin-bottom: 0.65rem;
     display: inline-block;
   }
   .cisl-body-text {
-    font-size: 0.92rem;
-    line-height: 1.62;
-    margin-bottom: 0.8rem;
+    font-size: 0.9rem;
+    line-height: 1.55;
+    margin-bottom: 0.6rem;
   }
   .cisl-actions {
     display: flex;
     flex-wrap: wrap;
-    gap: 0.5rem;
-    margin-top: 1rem;
-    padding-top: 0.85rem;
+    gap: 0.45rem;
+    margin-top: 0.75rem;
+    padding-top: 0.7rem;
     border-top: 1px solid var(--global-divider-color, #e2e8f0);
   }
   .cisl-btn {
     display: inline-flex;
     align-items: center;
-    gap: 0.4rem;
-    padding: 0.42rem 0.85rem;
-    font-size: 0.82rem;
+    gap: 0.35rem;
+    padding: 0.36rem 0.75rem;
+    font-size: 0.8rem;
     font-weight: 500;
     border-radius: 6px;
     text-decoration: none !important;
@@ -210,17 +210,17 @@ nav_order: 2
   }
   .cisl-drawer {
     display: none;
-    margin-top: 0.85rem;
-    padding: 0.9rem 1rem;
+    margin-top: 0.75rem;
+    padding: 0.8rem 0.95rem;
     border-radius: 8px;
     background: var(--global-bg-color, #f8fafc);
     border: 1px solid var(--global-divider-color, #e2e8f0);
-    font-size: 0.84rem;
+    font-size: 0.82rem;
   }
   .cisl-drawer pre {
     margin: 0;
     white-space: pre-wrap;
-    font-size: 0.78rem;
+    font-size: 0.76rem;
   }
 </style>
 
@@ -240,14 +240,14 @@ nav_order: 2
     <div class="cisl-card-grid">
       <div class="cisl-visual-col">
         <div class="cisl-figure-box">
-          <div class="cisl-figure-frame" style="--fig-ratio: 16 / 8.5;">
-            <object data="{{ '/assets/pdf/Fig6.pdf' | relative_url }}#toolbar=0&navpanes=0&scrollbar=0&view=Fit"
+          <div class="cisl-figure-frame" style="--fig-ratio: 16 / 6.2;">
+            <object data="{{ '/assets/pdf/Fig6.pdf' | relative_url }}#toolbar=0&navpanes=0&scrollbar=0&view=FitH"
                     type="application/pdf">
               <a href="{{ '/assets/pdf/Fig6.pdf' | relative_url }}" target="_blank">View VCam Overview (PDF)</a>
             </object>
           </div>
           <div class="cisl-figure-caption">
-            <strong>VCam Overview (Fig. 6):</strong> Multi-angle traffic cameras stream to the RSU (1), map to a georeferenced satellite plane (2), detect &amp; project dynamic objects (3), merge duplicates (4), and broadcast to the ego vehicle (5), which self-localizes (6), fuses views (7), and feeds downstream planning (8).
+            <strong>VCam Overview (Fig. 6):</strong> Roadside cameras project detections onto a shared top-down satellite plane (OGH + RWBF) for ego-AV self-localization (STVP).
           </div>
         </div>
 
@@ -285,11 +285,8 @@ nav_order: 2
         </div>
 
         <p class="cisl-body-text">
-          <strong>Motivation:</strong> Blind spots remain major safety hazards for both human drivers and autonomous vehicles (AVs). They become even more severe at intersections. One solution is to deploy 3D sensors, such as LiDAR, at intersections. These sensors share a 3D view of the intersection with nearby AVs. However, deploying expensive LiDAR at every intersection is impractical. Instead, we can leverage ubiquitous traffic cameras. However, cameras capture 2D projections of the 3D world. Fusing multiple camera views without the depth is challenging.
-        </p>
-
-        <p class="cisl-body-text">
-          <strong>System Design:</strong> To address this, instead of direct fusion, VCam fuses cameras in a shared top-down view. First, VCam aligns road orientations to project each camera onto the top-down view. Next, when a vehicle is visible in multiple views, small alignment errors can create duplicate vehicles. VCam merges duplicate vehicles based on cameras’ alignment accuracy and confidence. This creates a unified top-down view of the intersection. To use this shared view, an AV must find its own position within it. For this, VCam combines GPS, past motion, and the onboard camera to locate the AV.
+          Fusing multiple 2D traffic cameras without depth is challenging, yet deploying expensive LiDAR at every intersection is impractical.
+          <strong>System Design:</strong> Instead of direct fusion, VCam aligns road orientations to project each camera onto a shared top-down view, merges duplicate vehicles based on alignment accuracy and confidence, and combines GPS, past motion, and the onboard camera so the AV can locate itself within the unified view.
         </p>
 
         <div class="cisl-actions">
@@ -332,8 +329,8 @@ nav_order: 2
     <div class="cisl-card-grid">
       <div class="cisl-visual-col">
         <div class="cisl-figure-box">
-          <div class="cisl-figure-frame" style="--fig-ratio: 16 / 9;">
-            <object data="{{ '/assets/pdf/vrf_overview.pdf' | relative_url }}#toolbar=0&navpanes=0&scrollbar=0&view=Fit"
+          <div class="cisl-figure-frame" style="--fig-ratio: 16 / 8.5;">
+            <object data="{{ '/assets/pdf/vrf_overview.pdf' | relative_url }}#toolbar=0&navpanes=0&scrollbar=0&view=FitH"
                     type="application/pdf">
               <a href="{{ '/assets/pdf/vrf_overview.pdf' | relative_url }}" target="_blank">View VRF Overview (PDF)</a>
             </object>
@@ -357,7 +354,8 @@ nav_order: 2
         </div>
 
         <p class="cisl-body-text">
-          Roadside LiDAR units expand autonomous vehicle visibility beyond onboard sensor occlusions, but aligning and transmitting dense 3D point clouds over wireless links introduces high latency and coordinate drift. VRF enables low-latency, high-accuracy 3D point-cloud registration and fusion between roadside units and moving vehicles in real time.
+          Aligning and transmitting dense 3D LiDAR point clouds between roadside units and moving vehicles introduces high latency and coordinate drift.
+          <strong>System Design:</strong> VRF performs low-latency, high-accuracy 3D point-cloud registration and cooperative fusion directly between roadside infrastructure and connected vehicles in real time.
         </p>
 
         <div class="cisl-actions">
@@ -390,8 +388,8 @@ nav_order: 2
     <div class="cisl-card-grid">
       <div class="cisl-visual-col">
         <div class="cisl-figure-box">
-          <div class="cisl-figure-frame" style="--fig-ratio: 16 / 9;">
-            <object data="{{ '/assets/pdf/avr_overview.pdf' | relative_url }}#toolbar=0&navpanes=0&scrollbar=0&view=Fit"
+          <div class="cisl-figure-frame" style="--fig-ratio: 16 / 6.5;">
+            <object data="{{ '/assets/pdf/avr_overview.pdf' | relative_url }}#toolbar=0&navpanes=0&scrollbar=0&view=FitH"
                     type="application/pdf">
               <a href="{{ '/assets/pdf/avr_overview.pdf' | relative_url }}" target="_blank">View AVR Overview (PDF)</a>
             </object>
@@ -415,7 +413,8 @@ nav_order: 2
         </div>
 
         <p class="cisl-body-text">
-          Published in the ACM Digital Library (DOI: <code>10.1145/3774906.3800484</code>). Replace this sentence with your exact AVR abstract/system description from the ACM paper.
+          Connected vehicles face severe occlusion and wireless bandwidth constraints when sharing perception directly.
+          <strong>System Design:</strong> Published in the ACM Digital Library (DOI: <code>10.1145/3774906.3800484</code>). Replace this sentence with your exact one-paragraph system design summary from the AVR paper.
         </p>
 
         <div class="cisl-actions">
