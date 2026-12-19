@@ -234,7 +234,7 @@ nav_order: 2
         </div>
 
         <p class="cisl-body-text">
-          Deploying 3D sensors at every intersection is impractical, and fusing 2D traffic cameras without depth is hard. Instead of direct fusion, VCam aligns road orientations. It projects each camera onto a shared top-down view. Then, it merges duplicate vehicles using alignment accuracy and confidence. Finally, VCam combines GPS, past motion, and the onboard camera. This locates the AV in the unified view.
+          Deploying 3D sensors at every intersection is impractical, and fusing 2D traffic cameras without depth is hard. Instead of direct fusion, VCam aligns road orientations. It projects each camera onto a shared top-down view. Then, it merges duplicate vehicles using alignment accuracy and confidence. Finally, VCam combines GPS, past motion, and the onboard camera to localize an AV in the unified top-down view.
         </p>
 
         <div class="cisl-actions">
