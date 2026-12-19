@@ -371,8 +371,9 @@ nav_order: 2
 
         <div id="arc-bib" class="cisl-drawer">
           <pre>@inproceedings{khan2026arc,
-  title     = {ARC},
-  author    = {Khan, Kaleem Nawaz and others},
+  title     = {ARC: Vehicle-to-Vehicle Cooperative Perception},
+  author    = {Khan, Kaleem Nawaz and Ahmad, Fawad},
+  booktitle = {Proceedings of the ACM/IEEE International Conference on Embedded Networked Sensor Systems (SenSys)},
   year      = {2026},
   publisher = {ACM},
   doi       = {10.1145/3774906.3800484}
