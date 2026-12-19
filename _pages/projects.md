@@ -344,13 +344,13 @@ nav_order: 2
       <div>
         <div class="cisl-badges">
           <span class="cisl-badge-v2v">Vehicle-to-Vehicle (V2V) Cooperative Perception</span>
-          <span class="cisl-badge-neutral">ACM 2026</span>
+          <span class="cisl-badge-neutral">ACM/IEEE SenSys 2026</span>
         </div>
 
         <h2 class="cisl-project-title">ARC: Vehicle-to-Vehicle Cooperative Perception</h2>
 
         <div class="cisl-meta-line">
-          <strong><u>Kaleem Nawaz Khan</u></strong> et al.
+          <strong><u>Kaleem Nawaz Khan</u></strong>, Fawad Ahmad
         </div>
 
         <p class="cisl-body-text">
